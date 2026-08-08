@@ -2043,10 +2043,6 @@ if __name__ == "__main__":
 
   server_on()
   
-  # จุดที่แก้: เปลี่ยนจาก os.gettenv("TOKEN") เป็น os.getenv("TOKEN") 
-  # และเพิ่มทางเลือกเผื่อใส่ชื่อตัวแปรใน Render ว่า DISCORD_TOKEN
-  token = os.getenv("TOKEN") or os.getenv("DISCORD_TOKEN")
-  if not token:
-    raise ValueError("❌ ไม่พบ Environment Variable ชื่อ 'TOKEN' หรือ 'DISCORD_TOKEN' กรุณาตั้งค่าใน Render Dashboard")
-  
-  bot.run(token)
+token = os.getenv("TOKEN")
+
+bot.run(token)
